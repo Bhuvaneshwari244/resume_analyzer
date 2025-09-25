@@ -1,0 +1,13 @@
+
+
+
+Required Skills:
+- HTML, CSS, JavaScript
+- React.js or Angular
+- Node.js, Express.js
+- Python or Java (preferred for backend logic)
+- MongoDB
+- RESTful API development
+- Git and version control
+- Strong communication and teamwork
+

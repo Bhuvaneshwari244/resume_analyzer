@@ -1,0 +1,17 @@
+
+
+
+Required Skills:
+HTML,
+CSS, 
+JavaScript
+React.js  
+Angular
+Node.js, 
+Express.js
+Python 
+Java 
+MongoDB
+RESTful API development
+Git 
+
